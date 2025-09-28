@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MY_NAME — Roblox Scripting Portfolio</title>
+  <meta name="description" content="Portfolio showcasing Roblox scripting projects (GUIs, combat systems, obbies, etc.) with playable videos.">
+  <meta name="author" content="MY_NAME">
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card:#0f1724;
+      --muted:#9aa4b2;
+      --accent:#00c3ff;
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:var(--bg); color:#e6eef6}
+    a{color:var(--accent);text-decoration:none}
+    header{padding:28px 20px;border-bottom:1px solid rgba(255,255,255,0.03);backdrop-filter: blur(6px)}
+    .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:48px;height:48px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#5affc3);display:flex;align-items:center;justify-content:center;font-weight:700;color:#022;box-shadow:0 6px 18px rgba(0,0,0,0.5)}
+    nav{margin-left:auto}
+    nav a{margin-left:16px;color:var(--muted);font-weight:600}
+    header .top{display:flex;align-items:center}
+    main{padding:36px 0}
+    .hero{display:flex;gap:28px;align-items:center}
+    .hero .left{flex:1}
+    .hero h1{margin:0;font-size:28px}
+    .hero p{color:var(--muted);margin-top:8px;line-height:1.5}
+    .projects{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+    .project{background:var(--card);padding:12px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6);overflow:hidden}
+    .project h3{margin:8px 0 6px;font-size:16px}
+    .project p{margin:6px 0;color:var(--muted);font-size:14px}
+    .video-wrap{width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#000;display:block}
+    footer{padding:28px 0;border-top:1px solid rgba(255,255,255,0.03);color:var(--muted)}
+    @media (max-width:640px){
+      .hero{flex-direction:column;align-items:flex-start}
+      nav{margin-left:0;margin-top:10px}
+      .logo{width:44px;height:44px}
+    }
+    .meta{display:flex;gap:8px;align-items:center;margin-top:8px}
+    .chip{background:var(--glass);padding:6px 10px;border-radius:999px;color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <div class="brand">
+        <div class="logo">R</div>
+        <div>
+          <div style="font-weight:700">MY_NAME</div>
+          <div style="font-size:13px;color:var(--muted)">Roblox scripter — GUIs · Systems · Combat</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="left">
+        <h1>Hi — I'm MY_NAME, a Roblox scripter.</h1>
+        <p>I build GUIs, M1 combat systems, obbies, and monetized features for Roblox games. Below are some of my projects with playable videos — hosted right on this site.</p>
+        <div class="meta">
+          <div class="chip">Lua · Roblox Studio</div>
+          <div class="chip">39M visits (example)</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 style="margin-top:22px">Projects</h2>
+      <div class="projects">
+        <!-- Votes System Project -->
+        <div class="project">
+          <div class="video-wrap">
+            <video controls style="width:100%;height:100%;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.3)">
+              <source src="videos/VoteSystem.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <h3>Votes System</h3>
+          <p>A system that tracks and displays votes in the game. Works in real-time and updates the leaderboard.</p>
+        </div>
+        <!-- You can copy the project block above to add more videos -->
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:34px">
+      <h2>About</h2>
+      <p style="color:var(--muted)">I specialize in scripting systems for Roblox: user interface, backend-safe game logic, M1 melee combat, reward systems, and inventory/morph systems. I prefer clear, maintainable code and step-by-step tutorials.</p>
+    </section>
+
+    <section id="contact" style="margin-top:24px">
+      <h2>Contact</h2>
+      <p style="color:var(--muted)">Discord: <strong>YourDiscord#1234</strong> · Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+      <div>&copy; <span id="year"></span> MY_NAME — Roblox Scripting</div>
+      <div style="color:var(--muted);font-size:13px">Built with HTML &middot; Host: GitHub Pages</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
